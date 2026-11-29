@@ -1,0 +1,7 @@
+﻿# 统一换行，避免 Windows 下 CRLF 污染脚本
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.wav binary
+*.flac binary
+*.mp3 binary
